@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Primeiros Passos </title>
+    <style>
+        body{ font: 12pt Arial;}
+        button{ font-size: 12pt; padding: 30px;}
+    </style>
+</head>
+<body>
+    <!-- <h1>Interagindo com um botão</h1>
+    <button onclick="clicou()">Clica em mim!</button>
+    <script>
+        function clicou() {
+            window.alert("Você clicou no botão!")
+        }
+    </script> -->
+
+    <!-- <h1>Trabalhando com Dados v1.0</h1>
+    <button onclick="inicio()">Clique para começar</button>
+    <script>
+        function inicio(){
+            let nome = window.prompt('Qual é o seu nome?')
+            window.alert(`Olá, ${nome}! É um prazer te conhecer!`)
+        }
+    </script> -->
+
+    <h1>Trabalhando com Dados v2.0</h1>
+    <button onclick="inicio()">Clique aqui para começar</button>
+    <section id="resultado">
+        <p>Aqui vai aparecer o resultado.</p>
+    </section>
+    <script>
+        function inicio(){
+            let nome = window.prompt('Qual é o seu nome?')
+            let res = window.document.getElementById('resultado')
+            res.innerHTML = `<p>Olá, <strong>${nome}<\strong>! É um grande prazer te conhecer! &#x1F596`
+        }
+    </script>
+
+</body>
+</html>
